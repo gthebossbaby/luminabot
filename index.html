@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Lumina Mini App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-row">
+        <div class="logo">L</div>
+        <div>
+          <div class="brand-name">LUMINA</div>
+          <div class="brand-sub">Telegram Mini App</div>
+        </div>
+      </div>
+
+      <div class="nav-label">Explore</div>
+      <nav class="nav-list">
+        <button class="nav-item active">Featured</button>
+        <button class="nav-item">Live Rooms</button>
+        <button class="nav-item">Creator Drops</button>
+        <button class="nav-item">Promotions</button>
+        <button class="nav-item">VIP</button>
+        <button class="nav-item">Wallet</button>
+      </nav>
+
+      <div class="bonus-card">
+        <div class="bonus-kicker">Invite bonus</div>
+        <div class="bonus-title">300% referral boost</div>
+        <div class="bonus-copy">Presentation-only demo layout built to open correctly inside Telegram.</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <button class="icon-btn mobile-only" id="menuBtn">☰</button>
+        <div class="search-pill">Search experiences</div>
+        <div class="top-actions">
+          <button class="ghost-btn">Log in</button>
+          <button class="primary-btn">Sign up</button>
+        </div>
+      </header>
+
+      <section class="hero card">
+        <div class="hero-copy">
+          <div class="eyebrow">Telegram-connected front end</div>
+          <h1>Premium social rewards layout built for Telegram Mini Apps.</h1>
+          <p>This demo reads the real Telegram user when opened inside Telegram. In a normal browser it falls back to preview mode.</p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="copyReferralBtn">Copy referral link</button>
+            <button class="ghost-btn" id="expandBtn">Expand app</button>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="hero.png" alt="App artwork" />
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <div class="card profile-card">
+          <div class="section-title">Telegram Profile</div>
+          <div class="profile-lines">
+            <div><span>Name</span><strong id="tgName">Preview User</strong></div>
+            <div><span>Username</span><strong id="tgUsername">@preview_user</strong></div>
+            <div><span>User ID</span><strong id="tgId">Not detected</strong></div>
+            <div><span>Platform</span><strong id="tgPlatform">Browser preview</strong></div>
+            <div><span>Launch param</span><strong id="tgStartParam">None</strong></div>
+            <div><span>Status</span><strong id="tgStatus">Preview mode</strong></div>
+          </div>
+        </div>
+
+        <div class="card wallet-card">
+          <div class="section-title">Reward Wallet</div>
+          <div class="wallet-tabs" id="walletTabs">
+            <button class="wallet-tab active" data-type="BTC">BTC</button>
+            <button class="wallet-tab" data-type="ETH">ETH</button>
+            <button class="wallet-tab" data-type="TON">TON</button>
+          </div>
+          <div class="wallet-address" id="walletAddress">bc1q-lumina-demo-btc-wallet-8291</div>
+          <div class="wallet-actions">
+            <button class="primary-btn" id="copyAddressBtn">Copy address</button>
+            <button class="ghost-btn">Show QR</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="cards-row">
+        <article class="card feature-card">
+          <img src="promo.png" alt="Promotion art" />
+          <div class="feature-body">
+            <div class="feature-tag">Featured</div>
+            <h3>Referral Wave</h3>
+            <p>Invite friends through Telegram and track your launch parameter in-app.</p>
+          </div>
+        </article>
+        <article class="card feature-card">
+          <img src="card.png" alt="Creator art" />
+          <div class="feature-body">
+            <div class="feature-tag">Live</div>
+            <h3>Creator Sprint</h3>
+            <p>Responsive card layout inspired by premium gaming interfaces.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="card chat-card">
+        <div class="section-title">Community Chat</div>
+        <div class="chat-online"><span id="onlineCount">3642</span> online</div>
+        <div class="chat-feed" id="chatFeed"></div>
+        <div class="chat-compose">
+          <input id="chatInput" placeholder="Type a message" />
+          <button class="primary-btn" id="chatSendBtn">Send</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
